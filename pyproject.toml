@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rootintf-eventlog"
+version = "0.1.0"
+description = "In-memory event log: id-indexed store, timeouts, dependency queue (push/pop while waiting for dependencies), and causation chains; the Python twin of @rootintf/eventlog and cpp-EventLog"
+readme = "README.md"
+requires-python = ">=3.9"
+authors = [{ name = "K.Nevelsteen, PhD" }]
+keywords = ["ipsme"]
+dependencies = []
+
+[project.optional-dependencies]
+test = ["pytest>=7,<10"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
